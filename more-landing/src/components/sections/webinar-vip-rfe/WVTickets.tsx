@@ -17,7 +17,7 @@ export default function WVTickets() {
           Elige tu entrada
         </h2>
         <p className="mx-auto mt-3 max-w-xl text-center text-sm text-ink-muted">
-          Precio exclusivo de la Comunidad More. Todo lo que incluye cada una, por escrito y antes de pagar.
+          Todo lo que incluye cada una, por escrito y antes de pagar.
         </p>
 
         <div className="mt-10 grid gap-5 md:grid-cols-2">

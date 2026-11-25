@@ -666,7 +666,7 @@ https://moremigracion.com/taller-23nov/registro?utm_source=facebook&utm_medium=p
 
 ### 1.22 Webinar VIP "Del RFE a la visa" (`/webinar-vip-rfe`)
 
-Webinar en vivo para la **Comunidad More**, miércoles 25/11/2026 a las **8:00 PM Colombia**, con dos entradas: **General $50** y **VIP $97** (los precios y links de comunidad del taller). No aparece en buscadores: el enlace se comparte por correo y WhatsApp.
+Webinar en vivo, miércoles 25/11/2026 a las **8:00 PM Colombia**, con dos entradas a precio público: **General $67** y **VIP $127** (los links públicos del taller; migración `046`). No aparece en buscadores: el enlace se comparte por correo y WhatsApp.
 
 - **Contenido:** 4 bloques (qué piden los RFE y el plan de evidencias; costos y trámites de un RFE; qué hacer con la I-140 aprobada; el proyecto mientras no hay visas). General: en vivo, checklist anti-RFE y preguntas. VIP: además revisión del caso, grabación en 24 h y prioridad en preguntas (a confirmar con el equipo).
 - **Flujo:** formulario (nombre, correo, WhatsApp, entrada) → lead en `masterclass_leads` con source `webinar-vip-rfe-nov-26` y contacto en GHL con tag `Webinar-VIP-RFE-Nov-26` (+ `-General` / `-VIP`) → tarjeta de pago de la entrada elegida.

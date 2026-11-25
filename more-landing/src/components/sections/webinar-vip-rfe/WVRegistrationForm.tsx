@@ -353,7 +353,6 @@ export default function WVRegistrationForm() {
           event_label: WV_EVENT_LABEL,
           ghl_tag: WV_GHL_TAG,
           ticket_type: ticket,
-          price_tier: "comunidad",
           ...utmParams,
           capi_event_id: capiEventId,
           client_user_agent:
@@ -405,7 +404,7 @@ export default function WVRegistrationForm() {
               className="text-center mb-6"
             >
               <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-orange-dark">
-                Paso 1 de 2 · Comunidad More
+                Paso 1 de 2 · Webinar en vivo
               </p>
               <h2 className="font-sans text-2xl font-extrabold tracking-tight leading-tight text-navy-deep sm:text-3xl">
                 Reserva tu lugar en el{" "}
@@ -437,7 +436,7 @@ export default function WVRegistrationForm() {
               <div className="flex items-center justify-between bg-navy-ink px-6 py-3 text-[11px] font-bold uppercase tracking-[0.18em] sm:px-8">
                 <span className="flex items-center gap-2 text-white">
                   <Plane className="h-3.5 w-3.5 text-orange" aria-hidden />
-                  Comunidad More
+                  Webinar en vivo
                 </span>
                 <span className="text-navy-soft">{eventShortLabel(settings.wv_event_date)}</span>
               </div>

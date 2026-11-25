@@ -1,6 +1,6 @@
 import type { SiteSettingsMap } from "@/lib/supabase"
 
-/** Webinar "RFE, aprobación y espera" (25 nov 2026, 8:00 PM Colombia): Comunidad More, entradas General y VIP. */
+/** Webinar "RFE, aprobación y espera" (25 nov 2026, 8:00 PM Colombia): entradas General y VIP, precio público. */
 
 /** Identificadores en Supabase (`masterclass_leads.source`) y GHL. */
 export const WV_SOURCE = "webinar-vip-rfe-nov-26"
@@ -102,8 +102,8 @@ export const getWvTicket = (id: WvTicketId): WvTicket => WV_TICKETS.find((t) => 
 
 export const WV_FAQ = [
   {
-    q: "¿Quién puede entrar?",
-    a: "Es un webinar para la Comunidad More, con precio de comunidad. Si tienes dudas sobre tu acceso, escríbenos por WhatsApp.",
+    q: "¿Para quién es?",
+    a: "Para quien ya está en proceso de EB-2 NIW o lo va a presentar pronto: si te preocupa un RFE, si ya te aprobaron la I-140 o si estás esperando la visa.",
   },
   {
     q: "¿Qué diferencia hay entre General y VIP?",
@@ -130,7 +130,7 @@ export const WV_FAQ = [
 export const WV_PAGE_META = {
   title: `Webinar — ${WV_TITLE} | MORE`,
   description:
-    "Webinar en vivo para la Comunidad More: qué piden hoy los RFE, el plan de evidencias, costos, qué hacer con la I-140 aprobada y tu proyecto mientras esperas la visa.",
+    "Webinar en vivo con Ivon More: qué piden hoy los RFE, el plan de evidencias, costos, qué hacer con la I-140 aprobada y tu proyecto mientras esperas la visa.",
 } as const
 
 const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"]
