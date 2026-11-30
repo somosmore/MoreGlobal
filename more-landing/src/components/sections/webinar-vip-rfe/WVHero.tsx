@@ -32,7 +32,7 @@ export default function WVHero() {
         <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
           <span className="inline-flex items-center gap-2 rounded-full border border-orange/40 bg-orange/10 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-orange">
             <Crown className="h-3.5 w-3.5" aria-hidden />
-            Exclusivo Comunidad More · En vivo
+            Webinar en vivo · Con Ivon More
           </span>
           <h1 className="mx-auto mt-6 max-w-3xl font-sans text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl">
             {WV_TITLE}
