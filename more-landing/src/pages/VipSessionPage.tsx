@@ -11,19 +11,17 @@ import { VipFitSection } from "@/vip/components/VipFitSection"
 import { VipPricingSection } from "@/vip/components/VipPricingSection"
 import { VipFaq } from "@/vip/components/VipFaq"
 import { Backdrop } from "@/components/brand/Backdrop"
-import { VipOfferClosed } from "@/vip/components/VipOfferClosed"
-import { useOfferWindow } from "@/hooks/useOfferWindow"
 
 const DEFAULT_PAYMENT_LINK = "https://link.fastpaydirect.com/payment-link/69cea9584e543f5c4f105c5f"
 const DEFAULT_PRICE = "$97"
 
+/** Asesoría VIP: siempre activa, sin cuenta regresiva ni cierre de la oferta (desde 2026-11-30). */
 export default function VipSessionPage() {
   const { t } = useTranslation()
   const { settings, loading } = useSiteSettings()
 
   const paymentLink = settings.vip_payment_link || settings.calendar_url || DEFAULT_PAYMENT_LINK
   const price = settings.vip_price || DEFAULT_PRICE
-  const { expired, timeLeft } = useOfferWindow(settings.vip_countdown_date)
 
   useEffect(() => {
     document.title = t("vipPage.pageTitle")
@@ -36,37 +34,21 @@ export default function VipSessionPage() {
     <div className="min-h-screen bg-paper">
       <Navbar />
 
-      {!loading && expired ? (
-        <main>
-          <VipOfferClosed whatsappNumber={settings.whatsapp_number} />
-        </main>
-      ) : (
-        <main className="flex flex-col">
-          <VipHero
-            paymentLink={paymentLink}
-            price={price}
-            loading={loading}
-            timeLeft={timeLeft}
-          />
+      <main className="flex flex-col">
+        <VipHero paymentLink={paymentLink} price={price} loading={loading} />
 
-          <section className="relative overflow-hidden py-20 sm:py-24">
-            <Backdrop variant="section" />
-            <div className="relative mx-auto flex max-w-6xl flex-col gap-24 px-4 sm:px-6 lg:px-8">
-              <VipWhySection />
-              <VipReceiveSection paymentLink={paymentLink} price={price} loading={loading} />
-              <VipAboutIvon />
-              <VipFitSection />
-              <VipPricingSection
-                paymentLink={paymentLink}
-                price={price}
-                loading={loading}
-                timeLeft={timeLeft}
-              />
-              <VipFaq paymentLink={paymentLink} loading={loading} />
-            </div>
-          </section>
-        </main>
-      )}
+        <section className="relative overflow-hidden py-20 sm:py-24">
+          <Backdrop variant="section" />
+          <div className="relative mx-auto flex max-w-6xl flex-col gap-24 px-4 sm:px-6 lg:px-8">
+            <VipWhySection />
+            <VipReceiveSection paymentLink={paymentLink} price={price} loading={loading} />
+            <VipAboutIvon />
+            <VipFitSection />
+            <VipPricingSection paymentLink={paymentLink} price={price} loading={loading} />
+            <VipFaq paymentLink={paymentLink} loading={loading} />
+          </div>
+        </section>
+      </main>
 
       <Footer hideLandingFaq />
     </div>
